@@ -74,4 +74,4 @@ _git_prompt() {
 #   -------------------------------------------------------------
 setopt PROMPT_SUBST
 NEWLINE=$'\n'
-PROMPT='╭─`_git_prompt`%F{white}%*%f %F{87}%n%f@%F{63}%m%f %F{yellow}%~%f %F{13}${vcs_info_msg_0_}%f${NEWLINE}╰─$ '
+PROMPT='╭─`_git_prompt`%F{white}%D{%H:%M:%S}%f %F{87}%n%f@%F{63}%m%f %F{yellow}%~%f %F{13}${vcs_info_msg_0_}%f${NEWLINE}╰─$ '
